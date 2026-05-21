@@ -1,0 +1,13 @@
+program semExpr
+var
+  integer x;
+  char c;
+begin
+  x := c + 1;
+  c := x;
+  if c < x then
+    x := 1
+  else
+    x := 2
+  fi
+end.

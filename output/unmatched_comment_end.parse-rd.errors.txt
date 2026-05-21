@@ -1,0 +1,1 @@
+[PARSE] tests\lex_errors\unmatched_comment_end.snl:4:4 缺少 token `}` - 在 Program 中期望 `.`，当前为 `ERROR`

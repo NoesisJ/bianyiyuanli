@@ -1,0 +1,1 @@
+[LEX] tests\lex_errors\illegal_char.snl:5:10 非法字符 `@` - 字符不属于 SNL 字符表

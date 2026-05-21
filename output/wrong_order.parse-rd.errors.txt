@@ -1,0 +1,1 @@
+[PARSE] tests\syntax_errors\wrong_order.snl:5:1 缺少 token `var` - 在 Program 中期望 `.`，当前为 `VAR`

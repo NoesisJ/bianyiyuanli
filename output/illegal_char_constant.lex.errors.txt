@@ -1,0 +1,1 @@
+[LEX] tests\lex_errors\illegal_char_constant.snl:5:8 非法字符常量 `'ab'` - 兼容扩展 CHARC 只接受单个字符，如 'a'

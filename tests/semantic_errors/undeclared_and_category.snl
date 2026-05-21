@@ -1,0 +1,9 @@
+program semUndeclared
+type
+  t = integer;
+var
+  integer x;
+begin
+  y := 1;
+  t := 2
+end.

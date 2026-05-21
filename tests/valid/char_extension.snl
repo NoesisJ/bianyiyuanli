@@ -1,0 +1,7 @@
+program charDemo
+var
+  char c;
+begin
+  c := 'A';
+  write(c)
+end.

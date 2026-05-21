@@ -1,0 +1,6 @@
+program badToken
+var
+  integer x;
+begin
+  x := 12abc
+end.

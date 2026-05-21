@@ -1,0 +1,13 @@
+program arrayLower
+type
+  arr = array [3..5] of integer;
+var
+  arr a;
+  integer s;
+begin
+  a[3] := 1;
+  a[4] := 2;
+  a[5] := 3;
+  s := a[3] + a[4] + a[5];
+  write(s)
+end.

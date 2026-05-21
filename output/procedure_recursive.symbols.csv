@@ -1,0 +1,7 @@
+scope,level,name,kind,type,offset,size,isRefParam,params
+global,0,ans,var,integer,4,4,false,
+global,0,char,type,char,0,4,false,
+global,0,fact,proc,void,0,0,false,integer x
+global,0,integer,type,integer,0,4,false,
+global,0,n,var,integer,0,4,false,
+global.fact,1,x,param,integer,0,4,false,

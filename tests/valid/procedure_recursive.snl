@@ -1,0 +1,17 @@
+program procDemo
+var
+  integer n, ans;
+procedure fact(integer x);
+begin
+  if x < 2 then
+    ans := 1
+  else
+    fact(x - 1);
+    ans := ans * x
+  fi
+end
+begin
+  n := 5;
+  fact(n);
+  write(ans)
+end.

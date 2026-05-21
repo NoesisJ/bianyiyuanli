@@ -1,0 +1,6 @@
+scope,level,name,kind,type,offset,size,isRefParam,params
+global,0,char,type,char,0,4,false,
+global,0,inner,type,inner:record{x:integer},0,4,false,
+global,0,integer,type,integer,0,4,false,
+global,0,o,var,outer:record{f:inner:record{x:integer};g:record{y:integer}},0,8,false,
+global,0,outer,type,outer:record{f:inner:record{x:integer};g:record{y:integer}},0,8,false,

@@ -1,0 +1,7 @@
+program ioDemo
+var
+  integer x;
+begin
+  read(x);
+  write(x + 1)
+end.

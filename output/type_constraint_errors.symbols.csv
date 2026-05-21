@@ -1,0 +1,7 @@
+scope,level,name,kind,type,offset,size,isRefParam,params
+global,0,a,var,badarr:array[1..2] of rec:record{f:integer},4,8,false,
+global,0,badarr,type,badarr:array[1..2] of rec:record{f:integer},0,8,false,
+global,0,char,type,char,0,4,false,
+global,0,integer,type,integer,0,4,false,
+global,0,r,var,rec:record{f:integer},0,4,false,
+global,0,rec,type,rec:record{f:integer},0,4,false,

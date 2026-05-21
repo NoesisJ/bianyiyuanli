@@ -1,0 +1,8 @@
+program demo
+var
+  integer x, y;
+begin
+  x := 1 + 2 * 3;
+  y := x + 4;
+  write(y)
+end.

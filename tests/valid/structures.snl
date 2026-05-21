@@ -1,0 +1,26 @@
+program structures
+type
+  arr = array [1..5] of integer;
+  rec = record
+    integer a;
+    array [1..3] of integer b;
+  end;
+var
+  arr nums;
+  rec item;
+  integer i, sum;
+begin
+  i := 1;
+  sum := 0;
+  while i < 4 do
+    nums[i] := i * 2;
+    sum := sum + nums[i];
+    i := i + 1
+  endwh;
+  item.a := sum;
+  if item.a < 20 then
+    write(item.a)
+  else
+    write(0)
+  fi
+end.

@@ -1,0 +1,6 @@
+DIV 	: 0
+MULT 	: 0
+JUMP/BRANCH 	: 1
+MEM 	: 4
+OTHER 	: 16
+FinalCycle : 27.5

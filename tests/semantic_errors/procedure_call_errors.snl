@@ -1,0 +1,14 @@
+program semProc
+var
+  integer x;
+  char c;
+procedure p(integer a; var integer b);
+begin
+  b := a
+end
+begin
+  p(x);
+  p(c, x);
+  p(x, 1);
+  x()
+end.

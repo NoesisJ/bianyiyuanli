@@ -1,0 +1,22 @@
+program varNested
+var
+  integer x, y;
+procedure outer(integer n; var integer out);
+var
+  integer acc;
+procedure add(integer v);
+begin
+  acc := acc + v
+end
+begin
+  acc := 0;
+  add(n);
+  add(3);
+  out := acc
+end
+begin
+  x := 4;
+  y := 0;
+  outer(x, y);
+  write(y)
+end.

@@ -1,0 +1,10 @@
+program semParamLocal
+procedure p(integer x);
+var
+  integer x;
+begin
+  x := 1
+end
+begin
+  p(1)
+end.

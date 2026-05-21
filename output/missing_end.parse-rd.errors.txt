@@ -1,0 +1,4 @@
+[PARSE] tests\syntax_errors\missing_end.snl:5:9 缺少分号 `.` - 语句之间应使用 ; 分隔
+[PARSE] tests\syntax_errors\missing_end.snl:5:9 语句错误 `.` - 无法识别的语句，跳过当前 token
+[PARSE] tests\syntax_errors\missing_end.snl:6:1 缺少 token `EOF` - 在 ProgramBody 中期望 `END`，当前为 `EOF`
+[PARSE] tests\syntax_errors\missing_end.snl:6:1 缺少 token `EOF` - 在 Program 中期望 `.`，当前为 `EOF`

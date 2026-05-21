@@ -1,0 +1,200 @@
+stack=[$ ] top=Program input#0
+stack=[DeclarePart ProgramBody . $ ] top=ProgramHead input#0
+stack=[ProgramName DeclarePart ProgramBody . $ ] top=PROGRAM input#0
+stack=[DeclarePart ProgramBody . $ ] top=ProgramName input#1
+stack=[DeclarePart ProgramBody . $ ] top=ID input#1
+stack=[ProgramBody . $ ] top=DeclarePart input#2
+stack=[VarDecPart ProcDeclPart ProgramBody . $ ] top=TypeDecPart input#2
+stack=[VarDecPart ProcDeclPart ProgramBody . $ ] top=TypeDec input#2
+stack=[TypeDecList VarDecPart ProcDeclPart ProgramBody . $ ] top=TYPE input#2
+stack=[VarDecPart ProcDeclPart ProgramBody . $ ] top=TypeDecList input#3
+stack=[= TypeDef ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=TypeId input#3
+stack=[= TypeDef ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=ID input#3
+stack=[TypeDef ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top== input#4
+stack=[; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=TypeDef input#5
+stack=[; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=StructureType input#5
+stack=[; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=ArrayType input#5
+stack=[[ Low .. Top ] OF BaseType ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=ARRAY input#5
+stack=[Low .. Top ] OF BaseType ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=[ input#6
+stack=[.. Top ] OF BaseType ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=Low input#7
+stack=[.. Top ] OF BaseType ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=INTC input#7
+stack=[Top ] OF BaseType ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=.. input#8
+stack=[] OF BaseType ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=Top input#9
+stack=[] OF BaseType ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=INTC input#9
+stack=[OF BaseType ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=] input#10
+stack=[BaseType ; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=OF input#11
+stack=[; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=BaseType input#12
+stack=[; TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=INTEGER input#12
+stack=[TypeDecMore VarDecPart ProcDeclPart ProgramBody . $ ] top=; input#13
+stack=[VarDecPart ProcDeclPart ProgramBody . $ ] top=TypeDecMore input#14
+stack=[ProcDeclPart ProgramBody . $ ] top=VarDecPart input#14
+stack=[ProcDeclPart ProgramBody . $ ] top=VarDec input#14
+stack=[VarDecList ProcDeclPart ProgramBody . $ ] top=VAR input#14
+stack=[ProcDeclPart ProgramBody . $ ] top=VarDecList input#15
+stack=[VarIdList ; VarDecMore ProcDeclPart ProgramBody . $ ] top=TypeDef input#15
+stack=[VarIdList ; VarDecMore ProcDeclPart ProgramBody . $ ] top=ID input#15
+stack=[; VarDecMore ProcDeclPart ProgramBody . $ ] top=VarIdList input#16
+stack=[VarIdMore ; VarDecMore ProcDeclPart ProgramBody . $ ] top=ID input#16
+stack=[; VarDecMore ProcDeclPart ProgramBody . $ ] top=VarIdMore input#17
+stack=[VarDecMore ProcDeclPart ProgramBody . $ ] top=; input#17
+stack=[ProcDeclPart ProgramBody . $ ] top=VarDecMore input#18
+stack=[ProcDeclPart ProgramBody . $ ] top=VarDecList input#18
+stack=[VarIdList ; VarDecMore ProcDeclPart ProgramBody . $ ] top=TypeDef input#18
+stack=[VarIdList ; VarDecMore ProcDeclPart ProgramBody . $ ] top=BaseType input#18
+stack=[VarIdList ; VarDecMore ProcDeclPart ProgramBody . $ ] top=INTEGER input#18
+stack=[; VarDecMore ProcDeclPart ProgramBody . $ ] top=VarIdList input#19
+stack=[VarIdMore ; VarDecMore ProcDeclPart ProgramBody . $ ] top=ID input#19
+stack=[; VarDecMore ProcDeclPart ProgramBody . $ ] top=VarIdMore input#20
+stack=[VarDecMore ProcDeclPart ProgramBody . $ ] top=; input#20
+stack=[ProcDeclPart ProgramBody . $ ] top=VarDecMore input#21
+stack=[ProgramBody . $ ] top=ProcDeclPart input#21
+stack=[. $ ] top=ProgramBody input#21
+stack=[StmList END . $ ] top=BEGIN input#21
+stack=[END . $ ] top=StmList input#22
+stack=[StmMore END . $ ] top=Stm input#22
+stack=[AssCall StmMore END . $ ] top=ID input#22
+stack=[StmMore END . $ ] top=AssCall input#23
+stack=[StmMore END . $ ] top=AssignmentRest input#23
+stack=[:= Exp StmMore END . $ ] top=VariMore input#23
+stack=[Exp ] := Exp StmMore END . $ ] top=[ input#23
+stack=[] := Exp StmMore END . $ ] top=Exp input#24
+stack=[OtherTerm ] := Exp StmMore END . $ ] top=Term input#24
+stack=[OtherFactor OtherTerm ] := Exp StmMore END . $ ] top=Factor input#24
+stack=[OtherFactor OtherTerm ] := Exp StmMore END . $ ] top=INTC input#24
+stack=[OtherTerm ] := Exp StmMore END . $ ] top=OtherFactor input#25
+stack=[] := Exp StmMore END . $ ] top=OtherTerm input#25
+stack=[:= Exp StmMore END . $ ] top=] input#25
+stack=[Exp StmMore END . $ ] top=:= input#26
+stack=[StmMore END . $ ] top=Exp input#27
+stack=[OtherTerm StmMore END . $ ] top=Term input#27
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=Factor input#27
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=INTC input#27
+stack=[OtherTerm StmMore END . $ ] top=OtherFactor input#28
+stack=[StmMore END . $ ] top=OtherTerm input#28
+stack=[END . $ ] top=StmMore input#28
+stack=[StmList END . $ ] top=; input#28
+stack=[END . $ ] top=StmList input#29
+stack=[StmMore END . $ ] top=Stm input#29
+stack=[AssCall StmMore END . $ ] top=ID input#29
+stack=[StmMore END . $ ] top=AssCall input#30
+stack=[StmMore END . $ ] top=AssignmentRest input#30
+stack=[:= Exp StmMore END . $ ] top=VariMore input#30
+stack=[Exp ] := Exp StmMore END . $ ] top=[ input#30
+stack=[] := Exp StmMore END . $ ] top=Exp input#31
+stack=[OtherTerm ] := Exp StmMore END . $ ] top=Term input#31
+stack=[OtherFactor OtherTerm ] := Exp StmMore END . $ ] top=Factor input#31
+stack=[OtherFactor OtherTerm ] := Exp StmMore END . $ ] top=INTC input#31
+stack=[OtherTerm ] := Exp StmMore END . $ ] top=OtherFactor input#32
+stack=[] := Exp StmMore END . $ ] top=OtherTerm input#32
+stack=[:= Exp StmMore END . $ ] top=] input#32
+stack=[Exp StmMore END . $ ] top=:= input#33
+stack=[StmMore END . $ ] top=Exp input#34
+stack=[OtherTerm StmMore END . $ ] top=Term input#34
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=Factor input#34
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=INTC input#34
+stack=[OtherTerm StmMore END . $ ] top=OtherFactor input#35
+stack=[StmMore END . $ ] top=OtherTerm input#35
+stack=[END . $ ] top=StmMore input#35
+stack=[StmList END . $ ] top=; input#35
+stack=[END . $ ] top=StmList input#36
+stack=[StmMore END . $ ] top=Stm input#36
+stack=[AssCall StmMore END . $ ] top=ID input#36
+stack=[StmMore END . $ ] top=AssCall input#37
+stack=[StmMore END . $ ] top=AssignmentRest input#37
+stack=[:= Exp StmMore END . $ ] top=VariMore input#37
+stack=[Exp ] := Exp StmMore END . $ ] top=[ input#37
+stack=[] := Exp StmMore END . $ ] top=Exp input#38
+stack=[OtherTerm ] := Exp StmMore END . $ ] top=Term input#38
+stack=[OtherFactor OtherTerm ] := Exp StmMore END . $ ] top=Factor input#38
+stack=[OtherFactor OtherTerm ] := Exp StmMore END . $ ] top=INTC input#38
+stack=[OtherTerm ] := Exp StmMore END . $ ] top=OtherFactor input#39
+stack=[] := Exp StmMore END . $ ] top=OtherTerm input#39
+stack=[:= Exp StmMore END . $ ] top=] input#39
+stack=[Exp StmMore END . $ ] top=:= input#40
+stack=[StmMore END . $ ] top=Exp input#41
+stack=[OtherTerm StmMore END . $ ] top=Term input#41
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=Factor input#41
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=INTC input#41
+stack=[OtherTerm StmMore END . $ ] top=OtherFactor input#42
+stack=[StmMore END . $ ] top=OtherTerm input#42
+stack=[END . $ ] top=StmMore input#42
+stack=[StmList END . $ ] top=; input#42
+stack=[END . $ ] top=StmList input#43
+stack=[StmMore END . $ ] top=Stm input#43
+stack=[AssCall StmMore END . $ ] top=ID input#43
+stack=[StmMore END . $ ] top=AssCall input#44
+stack=[StmMore END . $ ] top=AssignmentRest input#44
+stack=[:= Exp StmMore END . $ ] top=VariMore input#44
+stack=[Exp StmMore END . $ ] top=:= input#44
+stack=[StmMore END . $ ] top=Exp input#45
+stack=[OtherTerm StmMore END . $ ] top=Term input#45
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=Factor input#45
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=Variable input#45
+stack=[VariMore OtherFactor OtherTerm StmMore END . $ ] top=ID input#45
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=VariMore input#46
+stack=[Exp ] OtherFactor OtherTerm StmMore END . $ ] top=[ input#46
+stack=[] OtherFactor OtherTerm StmMore END . $ ] top=Exp input#47
+stack=[OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=Term input#47
+stack=[OtherFactor OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=Factor input#47
+stack=[OtherFactor OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=INTC input#47
+stack=[OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=OtherFactor input#48
+stack=[] OtherFactor OtherTerm StmMore END . $ ] top=OtherTerm input#48
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=] input#48
+stack=[OtherTerm StmMore END . $ ] top=OtherFactor input#49
+stack=[StmMore END . $ ] top=OtherTerm input#49
+stack=[Exp StmMore END . $ ] top=AddOp input#49
+stack=[Exp StmMore END . $ ] top=+ input#49
+stack=[StmMore END . $ ] top=Exp input#50
+stack=[OtherTerm StmMore END . $ ] top=Term input#50
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=Factor input#50
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=Variable input#50
+stack=[VariMore OtherFactor OtherTerm StmMore END . $ ] top=ID input#50
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=VariMore input#51
+stack=[Exp ] OtherFactor OtherTerm StmMore END . $ ] top=[ input#51
+stack=[] OtherFactor OtherTerm StmMore END . $ ] top=Exp input#52
+stack=[OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=Term input#52
+stack=[OtherFactor OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=Factor input#52
+stack=[OtherFactor OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=INTC input#52
+stack=[OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=OtherFactor input#53
+stack=[] OtherFactor OtherTerm StmMore END . $ ] top=OtherTerm input#53
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=] input#53
+stack=[OtherTerm StmMore END . $ ] top=OtherFactor input#54
+stack=[StmMore END . $ ] top=OtherTerm input#54
+stack=[Exp StmMore END . $ ] top=AddOp input#54
+stack=[Exp StmMore END . $ ] top=+ input#54
+stack=[StmMore END . $ ] top=Exp input#55
+stack=[OtherTerm StmMore END . $ ] top=Term input#55
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=Factor input#55
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=Variable input#55
+stack=[VariMore OtherFactor OtherTerm StmMore END . $ ] top=ID input#55
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=VariMore input#56
+stack=[Exp ] OtherFactor OtherTerm StmMore END . $ ] top=[ input#56
+stack=[] OtherFactor OtherTerm StmMore END . $ ] top=Exp input#57
+stack=[OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=Term input#57
+stack=[OtherFactor OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=Factor input#57
+stack=[OtherFactor OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=INTC input#57
+stack=[OtherTerm ] OtherFactor OtherTerm StmMore END . $ ] top=OtherFactor input#58
+stack=[] OtherFactor OtherTerm StmMore END . $ ] top=OtherTerm input#58
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=] input#58
+stack=[OtherTerm StmMore END . $ ] top=OtherFactor input#59
+stack=[StmMore END . $ ] top=OtherTerm input#59
+stack=[END . $ ] top=StmMore input#59
+stack=[StmList END . $ ] top=; input#59
+stack=[END . $ ] top=StmList input#60
+stack=[StmMore END . $ ] top=Stm input#60
+stack=[StmMore END . $ ] top=OutputStm input#60
+stack=[( Exp ) StmMore END . $ ] top=WRITE input#60
+stack=[Exp ) StmMore END . $ ] top=( input#61
+stack=[) StmMore END . $ ] top=Exp input#62
+stack=[OtherTerm ) StmMore END . $ ] top=Term input#62
+stack=[OtherFactor OtherTerm ) StmMore END . $ ] top=Factor input#62
+stack=[OtherFactor OtherTerm ) StmMore END . $ ] top=Variable input#62
+stack=[VariMore OtherFactor OtherTerm ) StmMore END . $ ] top=ID input#62
+stack=[OtherFactor OtherTerm ) StmMore END . $ ] top=VariMore input#63
+stack=[OtherTerm ) StmMore END . $ ] top=OtherFactor input#63
+stack=[) StmMore END . $ ] top=OtherTerm input#63
+stack=[StmMore END . $ ] top=) input#63
+stack=[END . $ ] top=StmMore input#64
+stack=[. $ ] top=END input#64
+stack=[$ ] top=. input#65
+stack=[] top=$ input#66

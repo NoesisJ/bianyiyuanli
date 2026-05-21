@@ -1,0 +1,6 @@
+program missParen
+var
+  integer x;
+begin
+  write(x
+end.

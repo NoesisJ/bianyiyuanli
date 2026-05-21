@@ -1,0 +1,16 @@
+program semRecordNested
+type
+  inner = record
+    integer x;
+  end;
+  outer = record
+    inner f;
+    record
+      integer y;
+    end g;
+  end;
+var
+  outer o;
+begin
+  o.f := o.f
+end.

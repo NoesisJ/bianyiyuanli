@@ -1,0 +1,15 @@
+program scopeShadow
+var
+  integer x;
+procedure p();
+var
+  integer x;
+begin
+  x := 2;
+  write(x)
+end
+begin
+  x := 1;
+  p();
+  write(x)
+end.

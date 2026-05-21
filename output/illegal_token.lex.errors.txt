@@ -1,0 +1,1 @@
+[LEX] tests\lex_errors\illegal_token.snl:5:8 非法 token `12abc` - 数字开头的标识符不合法

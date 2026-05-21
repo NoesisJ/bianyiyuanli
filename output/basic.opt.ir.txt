@@ -1,0 +1,6 @@
+   0: (jmp, , , main_start)
+   1: (label, , , main_start)
+   2: (:=, 7, , global.x)
+   3: (:=, 11, , global.y)
+   4: (write, 11, , )
+   5: (halt, , , )

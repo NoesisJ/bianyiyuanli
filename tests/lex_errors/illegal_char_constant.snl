@@ -1,0 +1,6 @@
+program badChar
+var
+  char c;
+begin
+  c := 'ab'
+end.

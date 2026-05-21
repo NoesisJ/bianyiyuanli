@@ -1,0 +1,3 @@
+[PARSE] tests\lex_errors\illegal_char.snl:5:10 缺少分号 `@` - 语句之间应使用 ; 分隔
+[PARSE] tests\lex_errors\illegal_char.snl:5:10 语句错误 `@` - 无法识别的语句，跳过当前 token
+[PARSE] tests\lex_errors\illegal_char.snl:5:12 语句错误 `2` - 无法识别的语句，跳过当前 token

@@ -1,0 +1,12 @@
+program semTypeConstraints
+type
+  rec = record
+    integer f;
+  end;
+  badarr = array [1..2] of rec;
+var
+  rec r;
+  badarr a;
+begin
+  r := r
+end.

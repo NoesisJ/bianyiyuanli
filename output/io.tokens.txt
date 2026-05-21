@@ -1,0 +1,22 @@
+Line:Col  Lex          Sem
+   1:  1  PROGRAM       program
+   1:  9  ID            ioDemo
+   2:  1  VAR           var
+   3:  3  INTEGER       integer
+   3: 11  ID            x
+   3: 12  ;             ;
+   4:  1  BEGIN         begin
+   5:  3  READ          read
+   5:  7  (             (
+   5:  8  ID            x
+   5:  9  )             )
+   5: 10  ;             ;
+   6:  3  WRITE         write
+   6:  8  (             (
+   6:  9  ID            x
+   6: 11  +             +
+   6: 13  INTC          1
+   6: 14  )             )
+   7:  1  END           end
+   7:  4  .             .
+   8:  1  EOF           EOF

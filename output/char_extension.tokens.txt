@@ -1,0 +1,19 @@
+Line:Col  Lex          Sem
+   1:  1  PROGRAM       program
+   1:  9  ID            charDemo
+   2:  1  VAR           var
+   3:  3  CHAR          char
+   3:  8  ID            c
+   3:  9  ;             ;
+   4:  1  BEGIN         begin
+   5:  3  ID            c
+   5:  5  :=            :=
+   5:  8  CHARC         A
+   5: 11  ;             ;
+   6:  3  WRITE         write
+   6:  8  (             (
+   6:  9  ID            c
+   6: 10  )             )
+   7:  1  END           end
+   7:  4  .             .
+   8:  1  EOF           EOF

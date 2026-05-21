@@ -1,0 +1,2 @@
+[PARSE] tests\lex_errors\unclosed_comment.snl:8:1 缺少 token `EOF` - 在 ProgramBody 中期望 `END`，当前为 `EOF`
+[PARSE] tests\lex_errors\unclosed_comment.snl:8:1 缺少 token `EOF` - 在 Program 中期望 `.`，当前为 `EOF`

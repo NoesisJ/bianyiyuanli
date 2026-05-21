@@ -1,0 +1,18 @@
+ProK @1
+  PheadK @1
+    ProgramName(missSemi) @1
+  DeclarePart @2
+    TypeK @2
+    VarK @2
+      VarDec @3
+        BaseType(integer) @3
+        VarIdList @3
+          Id(x) @3
+    ProcDecK @4
+  StmLK @4
+    StmList @5
+      AssignK @5
+        IdV(x) @5
+        Const(1) @5
+      WriteK @6
+        IdV(x) @6

@@ -1,0 +1,7 @@
+program badComment
+var
+  integer x;
+begin
+  { this comment is not closed
+  x := 1
+end.

@@ -1,0 +1,4 @@
+program badRightBrace
+begin
+  write(1)
+end}

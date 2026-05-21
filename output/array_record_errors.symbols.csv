@@ -1,0 +1,8 @@
+scope,level,name,kind,type,offset,size,isRefParam,params
+global,0,a,type,a:array[1..2] of integer,0,8,false,
+global,0,arr,var,a:array[1..2] of integer,0,8,false,
+global,0,char,type,char,0,4,false,
+global,0,i,var,integer,12,4,false,
+global,0,integer,type,integer,0,4,false,
+global,0,r,type,r:record{f:integer},0,4,false,
+global,0,rec,var,r:record{f:integer},8,4,false,

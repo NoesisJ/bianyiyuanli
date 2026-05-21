@@ -1,0 +1,1 @@
+[PARSE] tests\lex_errors\illegal_token.snl:5:8 因子错误 `12abc` - 期望 ( Exp )、INTC 或变量

@@ -1,0 +1,1 @@
+[PARSE] tests\syntax_errors\trailing_semicolon.snl:6:1 多余分号 `;` - SNL 要求最后一条语句后不加分号

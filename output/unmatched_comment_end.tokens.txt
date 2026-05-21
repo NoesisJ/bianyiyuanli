@@ -1,0 +1,11 @@
+Line:Col  Lex          Sem
+   1:  1  PROGRAM       program
+   1:  9  ID            badRightBrace
+   2:  1  BEGIN         begin
+   3:  3  WRITE         write
+   3:  8  (             (
+   3:  9  INTC          1
+   3: 10  )             )
+   4:  1  END           end
+   4:  4  ERROR         }
+   5:  1  EOF           EOF

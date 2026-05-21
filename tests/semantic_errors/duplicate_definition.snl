@@ -1,0 +1,7 @@
+program semDup
+var
+  integer x;
+  char x;
+begin
+  x := 1
+end.

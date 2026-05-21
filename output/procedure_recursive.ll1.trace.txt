@@ -1,0 +1,196 @@
+stack=[$ ] top=Program input#0
+stack=[DeclarePart ProgramBody . $ ] top=ProgramHead input#0
+stack=[ProgramName DeclarePart ProgramBody . $ ] top=PROGRAM input#0
+stack=[DeclarePart ProgramBody . $ ] top=ProgramName input#1
+stack=[DeclarePart ProgramBody . $ ] top=ID input#1
+stack=[ProgramBody . $ ] top=DeclarePart input#2
+stack=[VarDecPart ProcDeclPart ProgramBody . $ ] top=TypeDecPart input#2
+stack=[ProcDeclPart ProgramBody . $ ] top=VarDecPart input#2
+stack=[ProcDeclPart ProgramBody . $ ] top=VarDec input#2
+stack=[VarDecList ProcDeclPart ProgramBody . $ ] top=VAR input#2
+stack=[ProcDeclPart ProgramBody . $ ] top=VarDecList input#3
+stack=[VarIdList ; VarDecMore ProcDeclPart ProgramBody . $ ] top=TypeDef input#3
+stack=[VarIdList ; VarDecMore ProcDeclPart ProgramBody . $ ] top=BaseType input#3
+stack=[VarIdList ; VarDecMore ProcDeclPart ProgramBody . $ ] top=INTEGER input#3
+stack=[; VarDecMore ProcDeclPart ProgramBody . $ ] top=VarIdList input#4
+stack=[VarIdMore ; VarDecMore ProcDeclPart ProgramBody . $ ] top=ID input#4
+stack=[; VarDecMore ProcDeclPart ProgramBody . $ ] top=VarIdMore input#5
+stack=[VarIdList ; VarDecMore ProcDeclPart ProgramBody . $ ] top=, input#5
+stack=[; VarDecMore ProcDeclPart ProgramBody . $ ] top=VarIdList input#6
+stack=[VarIdMore ; VarDecMore ProcDeclPart ProgramBody . $ ] top=ID input#6
+stack=[; VarDecMore ProcDeclPart ProgramBody . $ ] top=VarIdMore input#7
+stack=[VarDecMore ProcDeclPart ProgramBody . $ ] top=; input#7
+stack=[ProcDeclPart ProgramBody . $ ] top=VarDecMore input#8
+stack=[ProgramBody . $ ] top=ProcDeclPart input#8
+stack=[ProgramBody . $ ] top=ProcDec input#8
+stack=[ProcName ( ParamList ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=PROCEDURE input#8
+stack=[( ParamList ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=ProcName input#9
+stack=[( ParamList ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=ID input#9
+stack=[ParamList ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=( input#10
+stack=[) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=ParamList input#11
+stack=[) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=ParamDecList input#11
+stack=[ParamMore ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=Param input#11
+stack=[FormList ParamMore ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=TypeDef input#11
+stack=[FormList ParamMore ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=BaseType input#11
+stack=[FormList ParamMore ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=INTEGER input#11
+stack=[ParamMore ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=FormList input#12
+stack=[FidMore ParamMore ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=ID input#12
+stack=[ParamMore ) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=FidMore input#13
+stack=[) ; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=ParamMore input#13
+stack=[; ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=) input#13
+stack=[ProcDecPart ProcBody ProcDecMore ProgramBody . $ ] top=; input#14
+stack=[ProcBody ProcDecMore ProgramBody . $ ] top=ProcDecPart input#15
+stack=[ProcBody ProcDecMore ProgramBody . $ ] top=DeclarePart input#15
+stack=[VarDecPart ProcDeclPart ProcBody ProcDecMore ProgramBody . $ ] top=TypeDecPart input#15
+stack=[ProcDeclPart ProcBody ProcDecMore ProgramBody . $ ] top=VarDecPart input#15
+stack=[ProcBody ProcDecMore ProgramBody . $ ] top=ProcDeclPart input#15
+stack=[ProcDecMore ProgramBody . $ ] top=ProcBody input#15
+stack=[ProcDecMore ProgramBody . $ ] top=ProgramBody input#15
+stack=[StmList END ProcDecMore ProgramBody . $ ] top=BEGIN input#15
+stack=[END ProcDecMore ProgramBody . $ ] top=StmList input#16
+stack=[StmMore END ProcDecMore ProgramBody . $ ] top=Stm input#16
+stack=[StmMore END ProcDecMore ProgramBody . $ ] top=ConditionalStm input#16
+stack=[RelExp THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=IF input#16
+stack=[THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=RelExp input#17
+stack=[OtherRelE THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Exp input#17
+stack=[OtherTerm OtherRelE THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Term input#17
+stack=[OtherFactor OtherTerm OtherRelE THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Factor input#17
+stack=[OtherFactor OtherTerm OtherRelE THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Variable input#17
+stack=[VariMore OtherFactor OtherTerm OtherRelE THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=ID input#17
+stack=[OtherFactor OtherTerm OtherRelE THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=VariMore input#18
+stack=[OtherTerm OtherRelE THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherFactor input#18
+stack=[OtherRelE THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherTerm input#18
+stack=[THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherRelE input#18
+stack=[Exp THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=CmpOp input#18
+stack=[Exp THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=< input#18
+stack=[THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Exp input#19
+stack=[OtherTerm THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Term input#19
+stack=[OtherFactor OtherTerm THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Factor input#19
+stack=[OtherFactor OtherTerm THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=INTC input#19
+stack=[OtherTerm THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherFactor input#20
+stack=[THEN StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherTerm input#20
+stack=[StmList ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=THEN input#20
+stack=[ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=StmList input#21
+stack=[StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Stm input#21
+stack=[AssCall StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=ID input#21
+stack=[StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=AssCall input#22
+stack=[StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=AssignmentRest input#22
+stack=[:= Exp StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=VariMore input#22
+stack=[Exp StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=:= input#22
+stack=[StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Exp input#23
+stack=[OtherTerm StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Term input#23
+stack=[OtherFactor OtherTerm StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=Factor input#23
+stack=[OtherFactor OtherTerm StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=INTC input#23
+stack=[OtherTerm StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherFactor input#24
+stack=[StmMore ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherTerm input#24
+stack=[ELSE StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=StmMore input#24
+stack=[StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=ELSE input#24
+stack=[FI StmMore END ProcDecMore ProgramBody . $ ] top=StmList input#25
+stack=[StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Stm input#25
+stack=[AssCall StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=ID input#25
+stack=[StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=AssCall input#26
+stack=[StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=CallStmRest input#26
+stack=[ActParamList ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=( input#26
+stack=[) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=ActParamList input#27
+stack=[ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Exp input#27
+stack=[OtherTerm ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Term input#27
+stack=[OtherFactor OtherTerm ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Factor input#27
+stack=[OtherFactor OtherTerm ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Variable input#27
+stack=[VariMore OtherFactor OtherTerm ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=ID input#27
+stack=[OtherFactor OtherTerm ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=VariMore input#28
+stack=[OtherTerm ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherFactor input#28
+stack=[ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherTerm input#28
+stack=[Exp ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=AddOp input#28
+stack=[Exp ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=- input#28
+stack=[ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Exp input#29
+stack=[OtherTerm ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Term input#29
+stack=[OtherFactor OtherTerm ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Factor input#29
+stack=[OtherFactor OtherTerm ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=INTC input#29
+stack=[OtherTerm ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherFactor input#30
+stack=[ActParamMore ) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherTerm input#30
+stack=[) StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=ActParamMore input#30
+stack=[StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=) input#30
+stack=[FI StmMore END ProcDecMore ProgramBody . $ ] top=StmMore input#31
+stack=[StmList FI StmMore END ProcDecMore ProgramBody . $ ] top=; input#31
+stack=[FI StmMore END ProcDecMore ProgramBody . $ ] top=StmList input#32
+stack=[StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Stm input#32
+stack=[AssCall StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=ID input#32
+stack=[StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=AssCall input#33
+stack=[StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=AssignmentRest input#33
+stack=[:= Exp StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=VariMore input#33
+stack=[Exp StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=:= input#33
+stack=[StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Exp input#34
+stack=[OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Term input#34
+stack=[OtherFactor OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Factor input#34
+stack=[OtherFactor OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Variable input#34
+stack=[VariMore OtherFactor OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=ID input#34
+stack=[OtherFactor OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=VariMore input#35
+stack=[OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherFactor input#35
+stack=[Term OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=MultOp input#35
+stack=[Term OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=* input#35
+stack=[OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Term input#36
+stack=[OtherFactor OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Factor input#36
+stack=[OtherFactor OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=Variable input#36
+stack=[VariMore OtherFactor OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=ID input#36
+stack=[OtherFactor OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=VariMore input#37
+stack=[OtherTerm StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherFactor input#37
+stack=[StmMore FI StmMore END ProcDecMore ProgramBody . $ ] top=OtherTerm input#37
+stack=[FI StmMore END ProcDecMore ProgramBody . $ ] top=StmMore input#37
+stack=[StmMore END ProcDecMore ProgramBody . $ ] top=FI input#37
+stack=[END ProcDecMore ProgramBody . $ ] top=StmMore input#38
+stack=[ProcDecMore ProgramBody . $ ] top=END input#38
+stack=[ProgramBody . $ ] top=ProcDecMore input#39
+stack=[. $ ] top=ProgramBody input#39
+stack=[StmList END . $ ] top=BEGIN input#39
+stack=[END . $ ] top=StmList input#40
+stack=[StmMore END . $ ] top=Stm input#40
+stack=[AssCall StmMore END . $ ] top=ID input#40
+stack=[StmMore END . $ ] top=AssCall input#41
+stack=[StmMore END . $ ] top=AssignmentRest input#41
+stack=[:= Exp StmMore END . $ ] top=VariMore input#41
+stack=[Exp StmMore END . $ ] top=:= input#41
+stack=[StmMore END . $ ] top=Exp input#42
+stack=[OtherTerm StmMore END . $ ] top=Term input#42
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=Factor input#42
+stack=[OtherFactor OtherTerm StmMore END . $ ] top=INTC input#42
+stack=[OtherTerm StmMore END . $ ] top=OtherFactor input#43
+stack=[StmMore END . $ ] top=OtherTerm input#43
+stack=[END . $ ] top=StmMore input#43
+stack=[StmList END . $ ] top=; input#43
+stack=[END . $ ] top=StmList input#44
+stack=[StmMore END . $ ] top=Stm input#44
+stack=[AssCall StmMore END . $ ] top=ID input#44
+stack=[StmMore END . $ ] top=AssCall input#45
+stack=[StmMore END . $ ] top=CallStmRest input#45
+stack=[ActParamList ) StmMore END . $ ] top=( input#45
+stack=[) StmMore END . $ ] top=ActParamList input#46
+stack=[ActParamMore ) StmMore END . $ ] top=Exp input#46
+stack=[OtherTerm ActParamMore ) StmMore END . $ ] top=Term input#46
+stack=[OtherFactor OtherTerm ActParamMore ) StmMore END . $ ] top=Factor input#46
+stack=[OtherFactor OtherTerm ActParamMore ) StmMore END . $ ] top=Variable input#46
+stack=[VariMore OtherFactor OtherTerm ActParamMore ) StmMore END . $ ] top=ID input#46
+stack=[OtherFactor OtherTerm ActParamMore ) StmMore END . $ ] top=VariMore input#47
+stack=[OtherTerm ActParamMore ) StmMore END . $ ] top=OtherFactor input#47
+stack=[ActParamMore ) StmMore END . $ ] top=OtherTerm input#47
+stack=[) StmMore END . $ ] top=ActParamMore input#47
+stack=[StmMore END . $ ] top=) input#47
+stack=[END . $ ] top=StmMore input#48
+stack=[StmList END . $ ] top=; input#48
+stack=[END . $ ] top=StmList input#49
+stack=[StmMore END . $ ] top=Stm input#49
+stack=[StmMore END . $ ] top=OutputStm input#49
+stack=[( Exp ) StmMore END . $ ] top=WRITE input#49
+stack=[Exp ) StmMore END . $ ] top=( input#50
+stack=[) StmMore END . $ ] top=Exp input#51
+stack=[OtherTerm ) StmMore END . $ ] top=Term input#51
+stack=[OtherFactor OtherTerm ) StmMore END . $ ] top=Factor input#51
+stack=[OtherFactor OtherTerm ) StmMore END . $ ] top=Variable input#51
+stack=[VariMore OtherFactor OtherTerm ) StmMore END . $ ] top=ID input#51
+stack=[OtherFactor OtherTerm ) StmMore END . $ ] top=VariMore input#52
+stack=[OtherTerm ) StmMore END . $ ] top=OtherFactor input#52
+stack=[) StmMore END . $ ] top=OtherTerm input#52
+stack=[StmMore END . $ ] top=) input#52
+stack=[END . $ ] top=StmMore input#53
+stack=[. $ ] top=END input#53
+stack=[$ ] top=. input#54
+stack=[] top=$ input#55

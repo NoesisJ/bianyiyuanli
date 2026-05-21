@@ -1,0 +1,1 @@
+[PARSE] tests\syntax_errors\missing_semicolon.snl:6:3 缺少分号 `write` - 语句之间应使用 ; 分隔

@@ -1,0 +1,1 @@
+[PARSE] tests\syntax_errors\missing_rparen.snl:6:1 缺少 token `end` - 在 OutputStm 中期望 `)`，当前为 `END`

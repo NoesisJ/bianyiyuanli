@@ -1,0 +1,14 @@
+Line:Col  Lex          Sem
+   1:  1  PROGRAM       program
+   1:  9  ID            badChar
+   2:  1  VAR           var
+   3:  3  CHAR          char
+   3:  8  ID            c
+   3:  9  ;             ;
+   4:  1  BEGIN         begin
+   5:  3  ID            c
+   5:  5  :=            :=
+   5:  8  ERROR         'ab'
+   6:  1  END           end
+   6:  4  .             .
+   7:  1  EOF           EOF

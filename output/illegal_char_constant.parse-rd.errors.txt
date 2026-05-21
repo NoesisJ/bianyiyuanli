@@ -1,0 +1,1 @@
+[PARSE] tests\lex_errors\illegal_char_constant.snl:5:8 因子错误 `'ab'` - 期望 ( Exp )、INTC 或变量

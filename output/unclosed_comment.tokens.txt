@@ -1,0 +1,9 @@
+Line:Col  Lex          Sem
+   1:  1  PROGRAM       program
+   1:  9  ID            badComment
+   2:  1  VAR           var
+   3:  3  INTEGER       integer
+   3: 11  ID            x
+   3: 12  ;             ;
+   4:  1  BEGIN         begin
+   8:  1  EOF           EOF

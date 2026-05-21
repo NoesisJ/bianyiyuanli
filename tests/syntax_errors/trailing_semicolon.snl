@@ -1,0 +1,6 @@
+program trailingSemi
+var
+  integer x;
+begin
+  x := 1;
+end.

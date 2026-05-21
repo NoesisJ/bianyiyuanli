@@ -1,0 +1,9 @@
+program semForwardType
+type
+  a = b;
+  b = integer;
+var
+  a x;
+begin
+  x := 1
+end.

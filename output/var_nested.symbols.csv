@@ -1,0 +1,11 @@
+scope,level,name,kind,type,offset,size,isRefParam,params
+global,0,char,type,char,0,4,false,
+global,0,integer,type,integer,0,4,false,
+global,0,outer,proc,void,0,0,false,integer n;var integer out
+global,0,x,var,integer,0,4,false,
+global,0,y,var,integer,4,4,false,
+global.outer,1,acc,var,integer,8,4,false,
+global.outer,1,add,proc,void,0,0,false,integer v
+global.outer,1,n,param,integer,0,4,false,
+global.outer,1,out,param,integer,4,4,true,
+global.outer.add,2,v,param,integer,0,4,false,

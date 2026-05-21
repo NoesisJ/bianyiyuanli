@@ -1,0 +1,1 @@
+[LEX] tests\lex_errors\unclosed_comment.snl:5:3 未闭合注释 `{` - 注释从这里开始，但直到文件结束都没有遇到 }

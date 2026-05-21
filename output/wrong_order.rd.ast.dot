@@ -1,0 +1,27 @@
+digraph AST {
+  graph [rankdir=TB];
+  node [shape=box, style="rounded,filled", fillcolor="#eef6ff", fontname="Consolas"];
+  n0 [label="ProK"];
+  n1 [label="PheadK"];
+  n0 -> n1;
+  n2 [label="ProgramName\\nwrongOrder"];
+  n1 -> n2;
+  n3 [label="DeclarePart"];
+  n0 -> n3;
+  n4 [label="TypeK"];
+  n3 -> n4;
+  n5 [label="VarK"];
+  n3 -> n5;
+  n6 [label="ProcDecK"];
+  n3 -> n6;
+  n7 [label="StmLK"];
+  n0 -> n7;
+  n8 [label="StmList"];
+  n7 -> n8;
+  n9 [label="AssignK"];
+  n8 -> n9;
+  n10 [label="IdV\\nx"];
+  n9 -> n10;
+  n11 [label="Const\\n1"];
+  n9 -> n11;
+}

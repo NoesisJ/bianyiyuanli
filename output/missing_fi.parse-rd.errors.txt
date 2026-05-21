@@ -1,0 +1,6 @@
+[PARSE] tests\syntax_errors\missing_fi.snl:9:1 缺少分号 `end` - 语句之间应使用 ; 分隔
+[PARSE] tests\syntax_errors\missing_fi.snl:9:1 语句错误 `end` - 无法识别的语句，跳过当前 token
+[PARSE] tests\syntax_errors\missing_fi.snl:9:4 语句错误 `.` - 无法识别的语句，跳过当前 token
+[PARSE] tests\syntax_errors\missing_fi.snl:10:1 缺少 token `EOF` - 在 ConditionalStm 中期望 `FI`，当前为 `EOF`
+[PARSE] tests\syntax_errors\missing_fi.snl:10:1 缺少 token `EOF` - 在 ProgramBody 中期望 `END`，当前为 `EOF`
+[PARSE] tests\syntax_errors\missing_fi.snl:10:1 缺少 token `EOF` - 在 Program 中期望 `.`，当前为 `EOF`

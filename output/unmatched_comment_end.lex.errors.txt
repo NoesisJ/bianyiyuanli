@@ -1,0 +1,1 @@
+[LEX] tests\lex_errors\unmatched_comment_end.snl:4:4 非法字符 `}` - 注释结束符没有匹配的注释开始符
